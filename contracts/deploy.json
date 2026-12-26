@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "QuietTicketc4d7",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "owner_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
